@@ -1,0 +1,207 @@
+
+/* Basic Settings */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eaf0f8;
+    color: #333;
+    padding: 30px;
+}
+
+/* Main Container */
+
+.container {
+    max-width: 800px;
+    margin: auto;
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+/* Headings */
+
+h1 {
+    text-align: center;
+    color: #174b80;
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+
+h2 {
+    color: #174b80;
+    margin-bottom: 10px;
+}
+
+h3 {
+    color: #174b80;
+    margin-top: 25px;
+    margin-bottom: 12px;
+    border-bottom: 2px solid #174b80;
+    padding-bottom: 8px;
+}
+
+/* Horizontal Line */
+
+hr {
+    border: 1px solid #174b80;
+    margin-bottom: 20px;
+}
+
+/* Profile Photo */
+
+.photo {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.photo img {
+    width: 150px;
+    height: 170px;
+    object-fit: cover;
+    border: 4px solid #174b80;
+    border-radius: 12px;
+    padding: 3px;
+}
+
+/* Profile Section */
+
+.profile {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.profile p {
+    color: #666;
+}
+
+/* Table */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+td {
+    padding: 12px;
+    border: 1px solid #ddd;
+}
+
+td:first-child {
+    font-weight: bold;
+    width: 35%;
+    background: #f1f5fa;
+}
+
+/* Paragraph */
+
+p {
+    line-height: 1.7;
+    margin-bottom: 8px;
+}
+
+/* Lists */
+
+ul {
+    margin-left: 25px;
+    line-height: 2;
+}
+
+/* Buttons */
+
+.buttons {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.btn, button {
+    display: inline-block;
+    background: #174b80;
+    color: white;
+    padding: 13px 22px;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 14px;
+    margin: 8px;
+}
+
+.btn:hover, button:hover {
+    background: #0b2d50;
+}
+
+/* Center Text */
+
+.center {
+    text-align: center;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+    color: #888;
+    font-size: 13px;
+}
+
+/* Mobile Responsive */
+
+@media(max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .container {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+
+    td {
+        padding: 8px;
+        font-size: 13px;
+    }
+
+    .btn, button {
+        font-size: 12px;
+        padding: 11px 14px;
+    }
+}
+
+/* PDF Print Settings */
+
+@media print {
+
+    body {
+        background: white;
+        padding: 0;
+    }
+
+    .container {
+        box-shadow: none;
+        border-radius: 0;
+        padding: 15px;
+        max-width: 100%;
+    }
+
+    .buttons {
+        display: none;
+    }
+
+    footer {
+        display: none;
+    }
+
+}
